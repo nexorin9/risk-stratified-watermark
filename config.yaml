@@ -1,0 +1,18 @@
+# 风险分级规则模板与水印强度参数
+# 格式说明：
+#   report_type: 报告类型（如 CT/MRI/X-Ray/超声/病理等）
+#   dept: 科室（如 放射科/超声科/病理科等，* 表示全院）
+#   ai_service_id: AI 服务标识（* 表示所有服务）
+#   watermark_strength: strong（强水印）/ weak（弱水印）/ explicit（显式标注）
+#   priority: 规则优先级（数值越大优先级越高）
+
+default_strategy: weak
+default_strength: weak
+
+risk_rules: []
+# 示例规则：
+# - report_type: CT
+#   dept: 放射科
+#   ai_service_id: "*"
+#   watermark_strength: strong
+#   priority: 10

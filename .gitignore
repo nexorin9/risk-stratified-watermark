@@ -1,0 +1,36 @@
+# Environment
+.env
+.venv/
+venv/
+.venv
+
+# Project directories
+data/
+logs/
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Build & distribution
+dist/
+build/
+target/
+
+# Frontend
+node_modules/
+.next/
+.nuxt/
+
+# Coverage
+coverage/
+
+# Scores (round metadata, not project)
+score.json
